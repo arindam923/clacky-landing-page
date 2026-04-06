@@ -2,7 +2,6 @@ import React from "react";
 import { motion } from "motion/react";
 import {
 	Download,
-	Coffee,
 	Keyboard,
 	ShieldCheck,
 	Zap,
@@ -10,6 +9,8 @@ import {
 	ArrowRight,
 	Github,
 } from "lucide-react";
+
+const DOWNLOAD_URL = "https://marswanderer65.gumroad.com/l/kwsdue";
 
 const App: React.FC = () => {
 	const containerVariants = {
@@ -68,7 +69,9 @@ const App: React.FC = () => {
 							</a>
 						</div>
 						<a
-							href="#"
+							href={DOWNLOAD_URL}
+							target="_blank"
+							rel="noopener noreferrer"
 							className="btn btn-secondary"
 							style={{ padding: "0.6rem 1.5rem", fontSize: "0.875rem" }}
 						>
@@ -126,17 +129,14 @@ const App: React.FC = () => {
 							variants={itemVariants}
 							style={{ display: "flex", gap: "1rem", justifyContent: "center" }}
 						>
-							<a href="#" className="btn btn-primary">
+							<a
+								href={DOWNLOAD_URL}
+								target="_blank"
+								rel="noopener noreferrer"
+								className="btn btn-primary"
+							>
 								<Download size={20} style={{ marginRight: "10px" }} /> Download
 								for macOS
-							</a>
-							<a
-								href="https://gumroad.com"
-								target="_blank"
-								className="btn btn-secondary"
-							>
-								<Coffee size={20} style={{ marginRight: "10px" }} /> Support via
-								Gumroad
 							</a>
 						</motion.div>
 
@@ -255,7 +255,7 @@ const App: React.FC = () => {
 						}}
 					>
 						<img
-							src="/assets/clacky_app_mockup_1775354858565.png"
+							src="/assets/clacky-preview.png"
 							alt="MacOS Settings Tutorial"
 							style={{ width: "100%" }}
 						/>
@@ -282,7 +282,12 @@ const App: React.FC = () => {
 					<div
 						style={{ display: "flex", gap: "1rem", justifyContent: "center" }}
 					>
-						<a href="#" className="btn btn-primary">
+						<a
+							href={DOWNLOAD_URL}
+							target="_blank"
+							rel="noopener noreferrer"
+							className="btn btn-primary"
+						>
 							Download for macOS{" "}
 							<ArrowRight size={18} style={{ marginLeft: "10px" }} />
 						</a>
